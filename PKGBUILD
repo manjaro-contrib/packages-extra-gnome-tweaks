@@ -1,16 +1,15 @@
-
 # Maintainer: Stefano Capitani <stefano@manjaro.org>
 # Maintainer: Jan Alexander Steffens (heftig) <jan.steffens@gmail.com>
 # Contributor: Ionut Biru <ibiru@archlinux.org>
 
 pkgname=gnome-tweaks
 pkgver=3.34.0
-pkgrel=2.1
+pkgrel=4
 pkgdesc="Graphical interface for advanced GNOME 3 settings (Tweak Tool)"
 url="https://wiki.gnome.org/Apps/Tweaks"
 arch=(any)
 license=(GPL)
-depends=(gnome-settings-daemon python-gobject libhandy)
+depends=(gnome-settings-daemon python-gobject libhandy0)
 makedepends=(git meson)
 groups=(gnome-extra)
 provides=("gnome-tweak-tool=$pkgver")
